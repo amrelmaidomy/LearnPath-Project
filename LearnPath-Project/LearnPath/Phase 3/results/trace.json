@@ -1,0 +1,1887 @@
+{
+  "config": {
+    "demoProfile": "Builder",
+    "demoSeed": 42,
+    "limit": 12,
+    "trainEpisodes": 20000,
+    "trainSeeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "evalEpisodes": 600,
+    "evalSeeds": [
+      2026,
+      12026,
+      22026,
+      32026,
+      42026
+    ]
+  },
+  "q": [
+    {
+      "step": 1,
+      "state": {
+        "levels": [
+          2,
+          1,
+          0
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 0,
+        "format": 2,
+        "topicValues": [
+          12.023727623053743,
+          11.591537941168479,
+          11.216086639363407
+        ],
+        "formatValues": [
+          10.766051631781814,
+          11.104598906111395,
+          12.347296329625399
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 0,
+          "values": [
+            12.023727623053743,
+            11.591537941168479,
+            11.216086639363407
+          ],
+          "margin": 0.43218968188526397,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.7925788218253489
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.1429484652641293
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.1619008150203567
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.5383848021479434
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                0,
+                0
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              11.272796661866122,
+              12.701687860852877,
+              11.74959427239906
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 1,
+                "to": 0
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            10.766051631781814,
+            11.104598906111395,
+            12.347296329625399
+          ],
+          "margin": 1.242697423514004,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.7036797457992012
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.2629174762568909
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.3309432258594236
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.9279476370425979
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                1,
+                1,
+                0
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              11.450334253338417,
+              12.788919803594332,
+              11.376056996115832
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            1,
+            0
+          ],
+          "tired": true
+        },
+        "reward": 2.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": false
+      },
+      "totalReward": 2.5
+    },
+    {
+      "step": 2,
+      "state": {
+        "levels": [
+          3,
+          1,
+          0
+        ],
+        "tired": true
+      },
+      "decision": {
+        "topic": 2,
+        "format": 0,
+        "topicValues": [
+          null,
+          9.21259822796652,
+          10.45907041062336
+        ],
+        "formatValues": [
+          10.578613866812148,
+          8.841849566877974,
+          7.9412592670929225
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            9.21259822796652,
+            10.45907041062336
+          ],
+          "margin": 1.2464721826568397,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.6416805959926913
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.48312906226362
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.3299849655043157
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.0838139894880356
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                0,
+                0
+              ],
+              "tired": true
+            },
+            "action": 1,
+            "values": [
+              null,
+              10.782383142770884,
+              9.01831763955149
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 1,
+                "to": 0
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 0,
+          "values": [
+            10.578613866812148,
+            8.841849566877974,
+            7.9412592670929225
+          ],
+          "margin": 1.7367642999341744,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.9530141760346869
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.3005679819518339
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 3.616037409054217
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.8282456438838164
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                1,
+                1
+              ],
+              "tired": true
+            },
+            "action": 1,
+            "values": [
+              7.26812750988512,
+              8.70210781906384,
+              5.737852749497317
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 2,
+                "label": "Equations",
+                "from": 0,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            1,
+            1
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.77,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 4
+    },
+    {
+      "step": 3,
+      "state": {
+        "levels": [
+          3,
+          1,
+          1
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 1,
+        "format": 1,
+        "topicValues": [
+          null,
+          10.051841356074275,
+          8.661057225032762
+        ],
+        "formatValues": [
+          8.597690603747475,
+          10.18421392114867,
+          8.38480064804408
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 1,
+          "values": [
+            null,
+            10.051841356074275,
+            8.661057225032762
+          ],
+          "margin": 1.3907841310415137,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.47917448774818067
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.48334259647320454
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.9595069711857096
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.3600714089716348
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                1,
+                1
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              11.392231261989398,
+              9.628035141286254,
+              10.244837311905092
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 1,
+          "values": [
+            8.597690603747475,
+            10.18421392114867,
+            8.38480064804408
+          ],
+          "margin": 1.5865233174011948,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.6446134629281369
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.7946750970107583
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.9511912658251045
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.4081955470862457
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                1,
+                1
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              10.071809818971067,
+              10.0301018953157,
+              9.265799549834016
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            2,
+            1
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.91,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 5.5
+    },
+    {
+      "step": 4,
+      "state": {
+        "levels": [
+          3,
+          2,
+          1
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 1,
+        "format": 2,
+        "topicValues": [
+          null,
+          9.154338984610767,
+          8.248998104874955
+        ],
+        "formatValues": [
+          8.024867437403374,
+          8.329015373162301,
+          9.24215273765637
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 1,
+          "values": [
+            null,
+            9.154338984610767,
+            8.248998104874955
+          ],
+          "margin": 0.905340879735812,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.7803535660318985
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.9320937822049586
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.7043189129132355
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.3597788909206905
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                0
+              ],
+              "tired": false
+            },
+            "action": 2,
+            "values": [
+              null,
+              9.290344479120687,
+              9.830544913058826
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 2,
+                "label": "Equations",
+                "from": 1,
+                "to": 0
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            8.024867437403374,
+            8.329015373162301,
+            9.24215273765637
+          ],
+          "margin": 0.9131373644940695,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 3.008676539805059
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.3714326120840679
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.8453510204967234
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.4042100535632933
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                1,
+                1
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              8.597690603747475,
+              10.18421392114867,
+              8.38480064804408
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            1
+          ],
+          "tired": true
+        },
+        "reward": 2.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": false
+      },
+      "totalReward": 8
+    },
+    {
+      "step": 5,
+      "state": {
+        "levels": [
+          3,
+          3,
+          1
+        ],
+        "tired": true
+      },
+      "decision": {
+        "topic": 2,
+        "format": 1,
+        "topicValues": [
+          null,
+          null,
+          7.076660388882825
+        ],
+        "formatValues": [
+          6.164866018873146,
+          7.1753428973317135,
+          5.389106262235536
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            null,
+            7.076660388882825
+          ],
+          "margin": null,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.0832635538990154
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.0997374115005318
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.439647148726757
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.2381329819568423
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                1
+              ],
+              "tired": true
+            },
+            "action": 1,
+            "values": [
+              null,
+              7.794560093690077,
+              7.6972693273202495
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 1,
+          "values": [
+            6.164866018873146,
+            7.1753428973317135,
+            5.389106262235536
+          ],
+          "margin": 1.0104768784585678,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.1823574479134613
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.2650038977625861
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.3365779930436825
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.21529697675658177
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                1
+              ],
+              "tired": true
+            },
+            "action": 0,
+            "values": [
+              7.812074507184009,
+              7.722691938584074,
+              6.313975545157987
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            2
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.8300000000000001,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 9.5
+    },
+    {
+      "step": 6,
+      "state": {
+        "levels": [
+          3,
+          3,
+          2
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 2,
+        "format": 2,
+        "topicValues": [
+          null,
+          null,
+          6.368900639018321
+        ],
+        "formatValues": [
+          5.064259149445815,
+          5.466334275402379,
+          6.370591185415107
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            null,
+            6.368900639018321
+          ],
+          "margin": null,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.0475516943848462
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.7011003987231736
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.310021309855474
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.0865522343455822
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                3,
+                2
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              7.320031001410779,
+              null,
+              6.796140011241168
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            5.064259149445815,
+            5.466334275402379,
+            6.370591185415107
+          ],
+          "margin": 0.9042569100127285,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.69067383112811
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.9359729674144628
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 0.5251397646256675
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.6122579306106948
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                2
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              6.949156907184849,
+              7.10009714184956,
+              7.061061664816015
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            3
+          ],
+          "tired": true
+        },
+        "reward": 6.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": true
+      },
+      "totalReward": 16
+    }
+  ],
+  "sarsa": [
+    {
+      "step": 1,
+      "state": {
+        "levels": [
+          2,
+          1,
+          0
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 1,
+        "format": 1,
+        "topicValues": [
+          11.62970261144626,
+          12.322119673843071,
+          11.18711753059041
+        ],
+        "formatValues": [
+          10.902195366920218,
+          12.19303043491602,
+          10.116999070981402
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 1,
+          "values": [
+            11.62970261144626,
+            12.322119673843071,
+            11.18711753059041
+          ],
+          "margin": 0.6924170623968102,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 2.171755487320505
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.9420857182787685
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 3.3930492087383333
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.58649131945824
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                1,
+                1,
+                0
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              12.292275700193018,
+              11.039927432952291,
+              10.285685110053059
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 1,
+          "values": [
+            10.902195366920218,
+            12.19303043491602,
+            10.116999070981402
+          ],
+          "margin": 1.2908350679958023,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 2.514191581429406
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.4142987497363038
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 3.297135018776276
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.7284215400540699
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                0,
+                0
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              12.239421734666918,
+              11.085758564005175,
+              8.803768320689304
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 1,
+                "to": 0
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            2,
+            2,
+            0
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.91,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 1.5
+    },
+    {
+      "step": 2,
+      "state": {
+        "levels": [
+          2,
+          2,
+          0
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 0,
+        "format": 2,
+        "topicValues": [
+          11.867502530179275,
+          10.442639477417234,
+          10.404784232230327
+        ],
+        "formatValues": [
+          9.216095538897166,
+          10.28350486874049,
+          11.829345748242542
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 0,
+          "values": [
+            11.867502530179275,
+            10.442639477417234,
+            10.404784232230327
+          ],
+          "margin": 1.4248630527620403,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.10489623463245223
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.1463869006962284
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 3.7422202895641754
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 2.0452573071841798
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                1,
+                0
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              11.62970261144626,
+              12.322119673843071,
+              11.18711753059041
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            9.216095538897166,
+            10.28350486874049,
+            11.829345748242542
+          ],
+          "margin": 1.5458408795020517,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 6.749377700337687
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.1165981055357037
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 3.455456946686158
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 2.881625888725141
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                1,
+                2,
+                0
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              9.638396553952347,
+              12.005487961316039,
+              8.666467062069643
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            2,
+            0
+          ],
+          "tired": true
+        },
+        "reward": 2.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": false
+      },
+      "totalReward": 4
+    },
+    {
+      "step": 3,
+      "state": {
+        "levels": [
+          3,
+          2,
+          0
+        ],
+        "tired": true
+      },
+      "decision": {
+        "topic": 2,
+        "format": 0,
+        "topicValues": [
+          null,
+          8.59994989668174,
+          10.121226084120753
+        ],
+        "formatValues": [
+          10.119580315529507,
+          7.823636586035481,
+          7.3308931512096995
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            8.59994989668174,
+            10.121226084120753
+          ],
+          "margin": 1.521276187439014,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 2.4635855301103313
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.9473832311383935
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.91603113621837
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.5648887973851995
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                0
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              null,
+              10.021821744300775,
+              9.556337286735554
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 3,
+                "label": "Fatigue",
+                "from": true,
+                "to": false
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 0,
+          "values": [
+            10.119580315529507,
+            7.823636586035481,
+            7.3308931512096995
+          ],
+          "margin": 2.2959437294940264,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 3.612088762219623
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.9286560631270545
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.9774746734695783
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.5867365365406112
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                1
+              ],
+              "tired": true
+            },
+            "action": 1,
+            "values": [
+              7.818791940182006,
+              7.948368542804642,
+              6.767047760276014
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 2,
+                "label": "Equations",
+                "from": 0,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            2,
+            1
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.89,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 5.5
+    },
+    {
+      "step": 4,
+      "state": {
+        "levels": [
+          3,
+          2,
+          1
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 1,
+        "format": 2,
+        "topicValues": [
+          null,
+          9.212529186921886,
+          8.245509853172475
+        ],
+        "formatValues": [
+          7.330477759768492,
+          8.300191883981093,
+          9.312651820791084
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 1,
+          "values": [
+            null,
+            9.212529186921886,
+            8.245509853172475
+          ],
+          "margin": 0.9670193337494108,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.8111940201763075
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.6369565757546649
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.9938344055937574
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.3016368034421886
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                1
+              ],
+              "tired": true
+            },
+            "action": 2,
+            "values": [
+              null,
+              7.910892383479697,
+              7.941106014060629
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 3,
+                "label": "Fatigue",
+                "from": false,
+                "to": true
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            7.330477759768492,
+            8.300191883981093,
+            9.312651820791084
+          ],
+          "margin": 1.0124599368099911,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 3.5216535154881448
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 2.4572560926647897
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 2.009177326854641
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.8633998672813785
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                1,
+                1
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              8.276991726051293,
+              9.734434729028278,
+              7.9308119037578635
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 2,
+                "to": 1
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            1
+          ],
+          "tired": true
+        },
+        "reward": 2.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": false
+      },
+      "totalReward": 8
+    },
+    {
+      "step": 5,
+      "state": {
+        "levels": [
+          3,
+          3,
+          1
+        ],
+        "tired": true
+      },
+      "decision": {
+        "topic": 2,
+        "format": 1,
+        "topicValues": [
+          null,
+          null,
+          7.314285027547293
+        ],
+        "formatValues": [
+          6.320496207457503,
+          7.3271845684238235,
+          5.30429881979218
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            null,
+            7.314285027547293
+          ],
+          "margin": null,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.5370797994613689
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.5568826261119302
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.510227474188516
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.09979609180472426
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                1,
+                3,
+                1
+              ],
+              "tired": true
+            },
+            "action": 0,
+            "values": [
+              9.302242266109824,
+              null,
+              7.46083744293527
+            ],
+            "distance": 2,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 1
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 1,
+          "values": [
+            6.320496207457503,
+            7.3271845684238235,
+            5.30429881979218
+          ],
+          "margin": 1.0066883609663204,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.0861895722797739
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 0.6608755024672363
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.5251420753832217
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 0.043296236524501985
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                3,
+                1
+              ],
+              "tired": true
+            },
+            "action": 0,
+            "values": [
+              7.7317274178007604,
+              7.190684733878134,
+              5.837053494706681
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            2
+          ],
+          "tired": false
+        },
+        "reward": 1.5,
+        "correct": true,
+        "probability": 0.8300000000000001,
+        "mastered": false,
+        "done": false
+      },
+      "totalReward": 9.5
+    },
+    {
+      "step": 6,
+      "state": {
+        "levels": [
+          3,
+          3,
+          2
+        ],
+        "tired": false
+      },
+      "decision": {
+        "topic": 2,
+        "format": 2,
+        "topicValues": [
+          null,
+          null,
+          6.397957342464746
+        ],
+        "formatValues": [
+          4.886424080168405,
+          5.446279914408331,
+          6.396868588006261
+        ]
+      },
+      "explanation": {
+        "topic": {
+          "action": 2,
+          "values": [
+            null,
+            null,
+            6.397957342464746
+          ],
+          "margin": null,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 1.0660446114357007
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.5194822161204442
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 1.3183301402703638
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.1872179013832822
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                2,
+                3,
+                2
+              ],
+              "tired": false
+            },
+            "action": 0,
+            "values": [
+              7.250233174333835,
+              null,
+              6.603630082750268
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 0,
+                "label": "Arithmetic",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        },
+        "format": {
+          "action": 2,
+          "values": [
+            4.886424080168405,
+            5.446279914408331,
+            6.396868588006261
+          ],
+          "margin": 0.9505886735979301,
+          "importance": [
+            {
+              "feature": 0,
+              "label": "Arithmetic",
+              "score": 0.8049790254142547
+            },
+            {
+              "feature": 1,
+              "label": "Fractions",
+              "score": 1.5551060337897893
+            },
+            {
+              "feature": 2,
+              "label": "Equations",
+              "score": 0.3004206628637034
+            },
+            {
+              "feature": 3,
+              "label": "Fatigue",
+              "score": 1.1824975228637138
+            }
+          ],
+          "counterfactual": {
+            "state": {
+              "levels": [
+                3,
+                2,
+                2
+              ],
+              "tired": false
+            },
+            "action": 1,
+            "values": [
+              6.996869085002222,
+              7.731059081118252,
+              7.091745503952547
+            ],
+            "distance": 1,
+            "changes": [
+              {
+                "feature": 1,
+                "label": "Fractions",
+                "from": 3,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "result": {
+        "next": {
+          "levels": [
+            3,
+            3,
+            3
+          ],
+          "tired": true
+        },
+        "reward": 6.5,
+        "correct": true,
+        "probability": 0.94,
+        "mastered": true,
+        "done": true
+      },
+      "totalReward": 16
+    }
+  ]
+}

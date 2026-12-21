@@ -1,0 +1,10 @@
+algorithm,profile,episodes,reward,rewardSD,successPct,successPctSD,steps,stepsSD,accuracyPct,accuracyPctSD
+q,Starter,50,19.3,,100,,9.8,,92.52727273,
+sarsa,Starter,50,19.21,,100,,9.86,,91.85454545,
+random,Starter,50,-0.72,,8,,11.96,,44.60606061,
+q,Builder,50,14.68,,100,,6.88,,90.02857143,
+sarsa,Builder,50,15.1,,100,,6.6,,92.43809524,
+random,Builder,50,8.37,,76,,9.58,,63.52597403,
+q,Finisher,50,8.91,,100,,4.06,,81.7,
+sarsa,Finisher,50,8.82,,100,,4.12,,78.27142857,
+random,Finisher,50,7.47,,100,,5.02,,66.67380952,

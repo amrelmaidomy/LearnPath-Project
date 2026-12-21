@@ -1,0 +1,4 @@
+left,right,reward,rewardSD,successPct,successPctSD,steps,stepsSD,accuracyPct,accuracyPctSD
+q,sarsa,-0.08,,0,,0.05333333,,0.56392496,
+q,random,9.25666667,,38.66666667,,-1.94,,29.81666667,
+sarsa,random,9.33666667,,38.66666667,,-1.99333333,,29.2527417,

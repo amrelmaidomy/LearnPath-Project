@@ -1,0 +1,4 @@
+algorithm,episodes,reward,rewardSD,successPct,successPctSD,steps,stepsSD,accuracyPct,accuracyPctSD
+q,150,14.29666667,,100,,6.91333333,,88.08528139,
+sarsa,150,14.37666667,,100,,6.86,,87.52135642,
+random,150,5.04,,61.33333333,,8.85333333,,58.26861472,

@@ -1,0 +1,370 @@
+{
+  "config": {
+    "demoProfile": "Builder",
+    "demoSeed": 42,
+    "limit": 12,
+    "trainEpisodes": 20000,
+    "trainSeeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "evalEpisodes": 600,
+    "evalSeeds": [
+      2026,
+      12026,
+      22026,
+      32026,
+      42026
+    ]
+  },
+  "summary": [
+    {
+      "algorithm": "q",
+      "episodes": 3000,
+      "reward": 14.3285,
+      "rewardSD": 0.11529159890372674,
+      "successPct": 98.73333333333333,
+      "successPctSD": 0.4944132324730424,
+      "steps": 6.820333333333333,
+      "stepsSD": 0.06036233188927598,
+      "accuracyPct": 88.41156204906191,
+      "accuracyPctSD": 0.9433583679693279
+    },
+    {
+      "algorithm": "sarsa",
+      "episodes": 3000,
+      "reward": 14.341333333333333,
+      "rewardSD": 0.06114247932311696,
+      "successPct": 98.93333333333334,
+      "successPctSD": 0.3836954811073771,
+      "steps": 6.817333333333333,
+      "stepsSD": 0.029073661237927893,
+      "accuracyPct": 88.53358585858572,
+      "accuracyPctSD": 0.38962682887462297
+    },
+    {
+      "algorithm": "random",
+      "episodes": 3000,
+      "reward": 5.636666666666667,
+      "rewardSD": 0.06864259286737032,
+      "successPct": 64.66666666666666,
+      "successPctSD": 0.4999999999999952,
+      "steps": 8.753333333333334,
+      "stepsSD": 0.03126943839882254,
+      "accuracyPct": 59.49140692640697,
+      "accuracyPctSD": 0.30343728645068857
+    }
+  ],
+  "byProfile": [
+    {
+      "algorithm": "q",
+      "profile": "Starter",
+      "episodes": 1000,
+      "reward": 18.8355,
+      "rewardSD": 0.25559611695016027,
+      "successPct": 96.4,
+      "successPctSD": 1.4317821063276353,
+      "steps": 9.905000000000001,
+      "stepsSD": 0.10612492638395543,
+      "accuracyPct": 91.35772727272726,
+      "accuracyPctSD": 0.9984287184756498
+    },
+    {
+      "algorithm": "sarsa",
+      "profile": "Starter",
+      "episodes": 1000,
+      "reward": 18.8855,
+      "rewardSD": 0.17406356597519226,
+      "successPct": 96.9,
+      "successPctSD": 1.08397416943394,
+      "steps": 9.883,
+      "stepsSD": 0.07005355094497333,
+      "accuracyPct": 91.52939393939394,
+      "accuracyPctSD": 0.6683483009116522
+    },
+    {
+      "algorithm": "random",
+      "profile": "Starter",
+      "episodes": 1000,
+      "reward": 0.025500000000000002,
+      "rewardSD": 0.4756291885492311,
+      "successPct": 9.7,
+      "successPctSD": 0.9082951062292476,
+      "steps": 11.922999999999998,
+      "stepsSD": 0.01604680653588123,
+      "accuracyPct": 46.306666666666665,
+      "accuracyPctSD": 1.159009380178825
+    },
+    {
+      "algorithm": "q",
+      "profile": "Builder",
+      "episodes": 1000,
+      "reward": 14.957999999999998,
+      "rewardSD": 0.13474976808885417,
+      "successPct": 99.8,
+      "successPctSD": 0.27386127875258304,
+      "steps": 6.684,
+      "stepsSD": 0.08619744775803999,
+      "accuracyPct": 91.35610389610395,
+      "accuracyPctSD": 0.9842288307969775
+    },
+    {
+      "algorithm": "sarsa",
+      "profile": "Builder",
+      "episodes": 1000,
+      "reward": 14.975,
+      "rewardSD": 0.04616546328154802,
+      "successPct": 99.9,
+      "successPctSD": 0.223606797749979,
+      "steps": 6.678,
+      "stepsSD": 0.0352845575287549,
+      "accuracyPct": 91.47956709956713,
+      "accuracyPctSD": 0.48882704711633623
+    },
+    {
+      "algorithm": "random",
+      "profile": "Builder",
+      "episodes": 1000,
+      "reward": 9.1685,
+      "rewardSD": 0.3930275117596731,
+      "successPct": 84.3,
+      "successPctSD": 2.224859546128699,
+      "steps": 9.481,
+      "stepsSD": 0.15553938408004572,
+      "accuracyPct": 63.95857142857142,
+      "accuracyPctSD": 1.232266072658597
+    },
+    {
+      "algorithm": "q",
+      "profile": "Finisher",
+      "episodes": 1000,
+      "reward": 9.192000000000002,
+      "rewardSD": 0.11995311584114858,
+      "successPct": 100,
+      "successPctSD": 0,
+      "steps": 3.872,
+      "stepsSD": 0.0799687438940989,
+      "accuracyPct": 82.52085497835499,
+      "accuracyPctSD": 2.1523487032963797
+    },
+    {
+      "algorithm": "sarsa",
+      "profile": "Finisher",
+      "episodes": 1000,
+      "reward": 9.163499999999999,
+      "rewardSD": 0.11886967653695378,
+      "successPct": 100,
+      "successPctSD": 0,
+      "steps": 3.8909999999999996,
+      "stepsSD": 0.07924645102463576,
+      "accuracyPct": 82.59179653679654,
+      "accuracyPctSD": 1.2851898458702649
+    },
+    {
+      "algorithm": "random",
+      "profile": "Finisher",
+      "episodes": 1000,
+      "reward": 7.715999999999999,
+      "rewardSD": 0.14956812828941876,
+      "successPct": 100,
+      "successPctSD": 0,
+      "steps": 4.856,
+      "stepsSD": 0.0997120855262791,
+      "accuracyPct": 68.2089826839827,
+      "accuracyPctSD": 1.296295377527328
+    }
+  ],
+  "perSeed": [
+    {
+      "algorithm": "q",
+      "trainSeed": 42,
+      "evalSeed": 2026,
+      "episodes": 600,
+      "reward": 14.1725,
+      "successPct": 98.16666666666667,
+      "steps": 6.898333333333333,
+      "accuracyPct": 87.58677849927837
+    },
+    {
+      "algorithm": "sarsa",
+      "trainSeed": 42,
+      "evalSeed": 2026,
+      "episodes": 600,
+      "reward": 14.395,
+      "successPct": 99,
+      "steps": 6.79,
+      "accuracyPct": 89.07029220779205
+    },
+    {
+      "algorithm": "random",
+      "trainSeed": null,
+      "evalSeed": 2026,
+      "episodes": 600,
+      "reward": 5.649166666666667,
+      "successPct": 65.16666666666666,
+      "steps": 8.715,
+      "accuracyPct": 59.166901154401174
+    },
+    {
+      "algorithm": "q",
+      "trainSeed": 43,
+      "evalSeed": 12026,
+      "episodes": 600,
+      "reward": 14.463333333333333,
+      "successPct": 98.83333333333333,
+      "steps": 6.74,
+      "accuracyPct": 89.93697691197676
+    },
+    {
+      "algorithm": "sarsa",
+      "trainSeed": 43,
+      "evalSeed": 12026,
+      "episodes": 600,
+      "reward": 14.300833333333333,
+      "successPct": 98.66666666666667,
+      "steps": 6.831666666666667,
+      "accuracyPct": 88.4210317460316
+    },
+    {
+      "algorithm": "random",
+      "trainSeed": null,
+      "evalSeed": 12026,
+      "episodes": 600,
+      "reward": 5.55,
+      "successPct": 65.16666666666666,
+      "steps": 8.743333333333334,
+      "accuracyPct": 59.19493145743152
+    },
+    {
+      "algorithm": "q",
+      "trainSeed": 44,
+      "evalSeed": 22026,
+      "episodes": 600,
+      "reward": 14.350833333333334,
+      "successPct": 98.66666666666667,
+      "steps": 6.795,
+      "accuracyPct": 88.66558441558425
+    },
+    {
+      "algorithm": "sarsa",
+      "trainSeed": 44,
+      "evalSeed": 22026,
+      "episodes": 600,
+      "reward": 14.299166666666666,
+      "successPct": 98.5,
+      "steps": 6.8116666666666665,
+      "accuracyPct": 88.53674242424228
+    },
+    {
+      "algorithm": "random",
+      "trainSeed": null,
+      "evalSeed": 22026,
+      "episodes": 600,
+      "reward": 5.730833333333333,
+      "successPct": 64.5,
+      "steps": 8.755,
+      "accuracyPct": 59.82907647907649
+    },
+    {
+      "algorithm": "q",
+      "trainSeed": 45,
+      "evalSeed": 32026,
+      "episodes": 600,
+      "reward": 14.256666666666666,
+      "successPct": 98.5,
+      "steps": 6.8566666666666665,
+      "accuracyPct": 88.06138167388153
+    },
+    {
+      "algorithm": "sarsa",
+      "trainSeed": 45,
+      "evalSeed": 32026,
+      "episodes": 600,
+      "reward": 14.291666666666666,
+      "successPct": 99,
+      "steps": 6.86,
+      "accuracyPct": 87.99190115440102
+    },
+    {
+      "algorithm": "random",
+      "trainSeed": null,
+      "evalSeed": 32026,
+      "episodes": 600,
+      "reward": 5.659166666666667,
+      "successPct": 64,
+      "steps": 8.801666666666666,
+      "accuracyPct": 59.73538961038965
+    },
+    {
+      "algorithm": "q",
+      "trainSeed": 46,
+      "evalSeed": 42026,
+      "episodes": 600,
+      "reward": 14.399166666666666,
+      "successPct": 99.5,
+      "steps": 6.8116666666666665,
+      "accuracyPct": 87.80708874458861
+    },
+    {
+      "algorithm": "sarsa",
+      "trainSeed": 46,
+      "evalSeed": 42026,
+      "episodes": 600,
+      "reward": 14.42,
+      "successPct": 99.5,
+      "steps": 6.793333333333333,
+      "accuracyPct": 88.64796176046167
+    },
+    {
+      "algorithm": "random",
+      "trainSeed": null,
+      "evalSeed": 42026,
+      "episodes": 600,
+      "reward": 5.594166666666666,
+      "successPct": 64.5,
+      "steps": 8.751666666666667,
+      "accuracyPct": 59.53073593073598
+    }
+  ],
+  "paired": [
+    {
+      "left": "q",
+      "right": "sarsa",
+      "reward": -0.012833333333333386,
+      "rewardSD": 0.1409055534746591,
+      "successPct": -0.2,
+      "successPctSD": 0.4472135954999553,
+      "steps": 0.002999999999999936,
+      "stepsSD": 0.07197028707892052,
+      "accuracyPct": -0.12202380952382157,
+      "accuracyPctSD": 1.135005379854064
+    },
+    {
+      "left": "q",
+      "right": "random",
+      "reward": 8.691833333333333,
+      "rewardSD": 0.1614930339054908,
+      "successPct": 34.06666666666668,
+      "successPctSD": 0.7691987172809497,
+      "steps": -1.9330000000000003,
+      "stepsSD": 0.0696459299281415,
+      "accuracyPct": 28.92015512265494,
+      "accuracyPctSD": 1.0421216629809957
+    },
+    {
+      "left": "sarsa",
+      "right": "random",
+      "reward": 8.704666666666666,
+      "rewardSD": 0.10283752017408603,
+      "successPct": 34.26666666666667,
+      "successPctSD": 0.6932211447695086,
+      "steps": -1.936,
+      "stepsSD": 0.018012341448141806,
+      "accuracyPct": 29.042178932178764,
+      "accuracyPctSD": 0.6144748984319999
+    }
+  ]
+}

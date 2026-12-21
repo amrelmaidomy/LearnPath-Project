@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل مناقشة مشروع LearnPath</title>
+<link rel="icon" href="assets/mark.svg">
+<style>
+@font-face{font-family:Inter;src:url(assets/fonts/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Arabic;src:url(assets/fonts/arabic.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--blue:#2251ba;--ink:#122743;--muted:#49607b;--line:#dce6f2;--tint:#f1f6ff;--teal:#006a64}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7fc;color:var(--ink);font:400 16px/1.85 Inter,Arabic,Arial,sans-serif}
+a{color:var(--blue);text-underline-offset:.22em;font-weight:650}
+a:focus-visible{outline:3px solid #198683;outline-offset:4px}
+nav,main{width:min(92%,900px);margin:auto}
+nav,.head,.links,.brand{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+nav{padding:1.3rem 0}
+.brand{font-size:1.22em;font-weight:800;gap:8px;letter-spacing:-.04em}
+.brand img{width:34px}
+.links{font-size:.92em}
+section{margin:0 0 28px;background:#fff;padding:clamp(20px,5vw,54px);border-radius:20px;box-shadow:0 4px 24px #0f38720a;border:1px solid var(--line)}
+.head{color:var(--blue);font-size:.87em;font-weight:700;padding-bottom:.75em;border-bottom:2px solid var(--line)}
+.head bdi{font-variant-numeric:tabular-nums}
+h1,h2,h3{line-height:1.55;margin:0}
+h1,h2{font-size:clamp(1.5em,4vw,2em);margin:.5em 0 .32em;letter-spacing:0}
+h3{color:var(--blue);font-size:1.19em;margin:1.1em 0 .35em}
+p{margin:.4em 0 .76em}
+.intro{color:var(--muted);font-size:1.06em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.9em;margin:.85em 0}
+.box,.callout{padding:.84em 1.05em;background:var(--tint);border-radius:12px}
+.box strong{display:block;margin-bottom:.2em;color:var(--blue)}
+.box:last-child,.callout{background:#edf9f7}
+.box:last-child strong,.callout strong{color:var(--teal)}
+.callout{margin:.95em 0 0;border-inline-start:4px solid #16857a}
+bdi,code{direction:ltr;unicode-bidi:isolate;font-family:Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+bdi{white-space:nowrap}
+.formula{display:block;background:var(--tint);text-align:center;color:#173d8d;font-size:1.05em;padding:.48em .7em;font-weight:600;border-radius:10px;margin:.72em 0}
+table{border-collapse:collapse;width:100%;font-size:.95em;margin:.8em 0;line-height:1.62}
+th,td{padding:.58em .7em;text-align:start;border-bottom:1px solid var(--line)}
+thead{background:var(--tint);color:#204481}
+th{font-weight:650}
+td{font-variant-numeric:tabular-nums}
+td bdi,th bdi{display:inline-block}
+.results :is(th,td):not(:first-child){text-align:center}
+.note{font-size:.88em;color:var(--muted);margin-top:.65em}
+dl{margin:.6em 0 0}
+dt{font-weight:700;margin-top:.52em}
+dd{margin:0;color:#2d465f}
+@media screen and (max-width:650px){
+  body{font-size:15px}
+  nav{justify-content:center;gap:.45em}
+  .links{width:100%;justify-content:center;gap:1.5em}
+  section{padding:18px 14px;border-radius:14px}
+  .grid{grid-template-columns:1fr}
+  .head{font-size:.79em}
+  table{font-size:.86em}
+  th,td{padding:.5em .28em}
+  .results{font-size:clamp(10px,3vw,14px)}
+  .results th bdi{white-space:nowrap}
+  .formula{font-size:.92em}
+  tbody td bdi{white-space:normal}
+  section:nth-of-type(2) table bdi{white-space:normal}
+}
+@page{size:A4;margin:15mm 16mm}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body{font-size:10.7pt;line-height:1.68;background:white}
+  section:last-child{line-height:1.63}
+  nav{display:none}
+  main{width:100%}
+  section{margin:0;padding:0;border:none;box-shadow:none;break-after:page}
+  section:last-child{break-after:auto}
+  h1,h2{font-size:19pt}
+  h3{margin-top:.85em}
+  p{orphans:2;widows:2}
+  table,.box,.callout,.formula{break-inside:avoid}
+  .head{font-size:10pt}
+}
+</style>
+</head>
+<body>
+<nav aria-label="روابط المشروع">
+  <div class="brand" dir="ltr"><img src="assets/mark.svg" alt="">LearnPath</div>
+  <div class="links"><a href="index.html">افتح المحاكاة</a><a href="MODEL.md">اقرأ تفاصيل النموذج</a></div>
+</nav>
+<main>
+<section aria-labelledby="first">
+  <div class="head"><span>دليل مناقشة مشروع <bdi>LearnPath</bdi></span><bdi>01 / 03</bdi></div>
+  <h1 id="first">كيف يختار النظام الدرس التالي؟</h1>
+  <p class="intro">طالب أتقن أساسيات الحساب لكنه يتعثر في الكسور. هل نبدأ بالكسور فورًا، أم نكمل الحساب أولًا؟ يتعلّم النظام من نتائج سلاسل كاملة من الدروس، لأن قرارًا ناجحًا الآن قد يزيد إرهاق الطالب في الخطوة التالية.</p>
+  <h3>كيف يتعاون الوكيلان؟</h3>
+  <p>نمثّل حالة الطالب بثلاثة مستويات بالترتيب الثابت <strong>الحساب، الكسور، المعادلات</strong>، ومؤشر للإرهاق. كل مستوى من 0 إلى 3، وبلوغ 3 يعني الإتقان. لدينا <bdi>4³ × 2 = 128</bdi> حالة، منها حالتان مكتملتان تختلفان في الإرهاق.</p>
+  <div class="grid">
+    <div class="box"><strong>١. وكيل الموضوع</strong>يقرأ الحالة ويختار موضوعًا لم يصل إلى الإتقان، ثم يرسل اختياره إلى الوكيل الثاني. جدول قيمه بحجم <bdi>128 × 3</bdi>.</div>
+    <div class="box"><strong>٢. وكيل النشاط</strong>يقرأ الحالة والموضوع المختار، ثم يختار مثالًا محلولًا أو تدريبًا موجّهًا أو تحديًا. جدول قيمه بحجم <bdi>384 × 3</bdi>.</div>
+  </div>
+  <p>بعد النشاط يجيب الطالب عن سؤال. ترفع الإجابة الصحيحة مستوى الموضوع المختار درجة واحدة، والخطأ يترك المستويات كما هي. يزيل المثال المحلول الإرهاق، ويُحدثه التحدي، أما التدريب الموجّه فيُحدثه عند الخطأ فقط.</p>
+  <h3>جرّب أول خطوة من السجل الفعلي</h3>
+  <p>اختر <bdi>Builder</bdi> و<bdi>Q-learning</bdi> مع 20,000 حلقة تدريب وبذرة 42 للتدريب والمحاكاة. يبدأ الطالب مرتاحًا عند <bdi>(2, 1, 0)</bdi>. يعرض الجدول تقديرات العائد المستقبلي المخصوم لكل اختيار. يفوز الأعلى في كل صف.</p>
+  <table>
+    <thead><tr><th scope="col">الوكيل</th><th scope="col">الخيار الأول</th><th scope="col">الخيار الثاني</th><th scope="col">الخيار الثالث</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">الموضوع</th><td><strong>الحساب <bdi>12.024</bdi></strong></td><td>الكسور <bdi>11.592</bdi></td><td>المعادلات <bdi>11.216</bdi></td></tr>
+      <tr><th scope="row">النشاط</th><td>مثال محلول <bdi>10.766</bdi></td><td>تدريب موجّه <bdi>11.105</bdi></td><td><strong>تحدٍّ <bdi>12.347</bdi></strong></td></tr>
+    </tbody>
+  </table>
+  <p>أعطى المحاكي تحدي الحساب احتمال نجاح <bdi>94%</bdi>. نجحت المحاولة، فصارت الحالة <bdi>(3, 1, 0)</bdi> مع إرهاق. تلقّى الوكيلان المكافأة نفسها، وهي <bdi>−0.5 + 2 + 1 = 2.5</bdi> بعد خصم تكلفة المحاولة وإضافة مكافأتَي الإجابة الصحيحة وإتقان الحساب.</p>
+  <div class="callout"><strong>ماذا حدث بعدها؟</strong> خرج الحساب من الخيارات، فاختار الوكيلان مثالًا محلولًا في المعادلات. انتهت الحلقة بعد 6 محاولات بعائد 16. في المقابل، بدأت <bdi>SARSA</bdi> بتدريب موجّه في الكسور ووصلت إلى النتيجة نفسها بمسار مختلف.</div>
+  <p class="note">تنتهي الحلقة بإتقان المهارات الثلاث أو بعد 12 محاولة. كل خطأ يكلّف <bdi>1.5</bdi> مع تكلفة المحاولة، وإكمال المهارات جميعًا يمنح 4 نقاط إضافية.</p>
+</section>
+<section aria-labelledby="second">
+  <div class="head"><span><bdi>LearnPath</bdi> · التدريب وتفسير القرارات</span><bdi>02 / 03</bdi></div>
+  <h2 id="second">ما الفرق بين الخوارزميتين؟</h2>
+  <p>في كل تجربة يتدرّب الوكيلان بالخوارزمية نفسها، ولكل وكيل جدول مستقل يبدأ بأصفار. أثناء التدريب يستكشف كل وكيل أحيانًا باختيار عشوائي مسموح. ينخفض احتمال الاستكشاف <bdi>ε</bdi> من <bdi>0.80</bdi> إلى <bdi>0.05</bdi> خلال أول <bdi>80%</bdi> من التدريب ثم يثبت. عند التقييم نوقف الاستكشاف وتعديل الجداول.</p>
+  <h3>كيف نحدّث قيمة القرار؟</h3>
+  <code class="formula">Q<sub>new</sub> = Q<sub>old</sub> + α (r + γ B − Q<sub>old</sub>)</code>
+  <p>تمثّل <bdi>r</bdi> المكافأة الفورية، ويحدد <bdi>α</bdi> مقدار التصحيح وينخفض من <bdi>0.25</bdi> إلى <bdi>0.03</bdi>. يعطي معامل الخصم <bdi>γ = 0.95</bdi> وزنًا أقل للمكافآت البعيدة. الفرق بين الطريقتين في قيمة الاستمرار <bdi>B</bdi>، وتساوي صفرًا عند انتهاء الحلقة لأي سبب.</p>
+  <div class="grid">
+    <div class="box"><strong><bdi>Q-learning</bdi></strong>تستخدم أكبر قيمة بين الأفعال المسموحة في الحالة التالية، حتى إذا كان الوكيل سيستكشف فعلًا آخر.</div>
+    <div class="box"><strong><bdi>SARSA</bdi></strong>تستخدم قيمة الفعل التالي الذي اختارته سياسة التدريب، وتنفّذ هذا الفعل نفسه في الخطوة التالية.</div>
+  </div>
+  <h3>مثال حسابي افتراضي لوكيل النشاط</h3>
+  <p>لنفترض أن وكيل الموضوع اختار المعادلات للخطوة التالية. في الطريقتين نقرأ صف الأنشطة الخاص <strong>بالمعادلات في الحالة التالية</strong>. إذا كانت القيم <bdi>(6, 2, 1)</bdi> واختار الوكيل التدريب الموجّه استكشافًا، فأفضل قيمة 6 وقيمة الفعل المختار 2. لنحسب التحديث لنفس القيمة القديمة 4 والمكافأة <bdi>2.5</bdi>.</p>
+  <table>
+    <thead><tr><th scope="col">الخوارزمية</th><th scope="col">حساب القيمة الجديدة</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><bdi>Q-learning</bdi></th><td><bdi>4 + 0.25 × (2.5 + 0.95 × 6 − 4) = <strong>5.05</strong></bdi></td></tr>
+      <tr><th scope="row"><bdi>SARSA</bdi></th><td><bdi>4 + 0.25 × (2.5 + 0.95 × 2 − 4) = <strong>4.10</strong></bdi></td></tr>
+    </tbody>
+  </table>
+  <h3>كيف نفسّر قرار الحساب والتحدي في الصفحة الأولى؟</h3>
+  <p><strong>أهمية الخصائص.</strong> نغيّر مدخلًا واحدًا كل مرة مع إبقاء الحساب متاحًا، ونحسب متوسط التغيّر المطلق في قيمة الفعل الأصلي. كانت أعلى حساسية لمستوى المعادلات، وبلغت <bdi>2.162</bdi> لاختيار الحساب و<bdi>2.331</bdi> لاختيار التحدي. قد تتغيّر القيمة دون أن يتغيّر الاختيار.</p>
+  <p><strong>التفسير المضاد للواقع.</strong> نبحث عن أقرب حالة يتغيّر فيها القرار مع بقاء الموضوع الأصلي متاحًا. لو كان مستوى الكسور 0 بدلًا من 1 لاختار الوكيل الأول الكسور. وفي اختبار منفصل، لو كان مستوى الحساب 1 بدلًا من 2 مع تثبيت رسالة «الحساب»، لاختار الوكيل الثاني تدريبًا موجّهًا.</p>
+  <div class="callout"><strong>انتبه للفرق.</strong> نقيس القرب بمجموع فروق المستويات المطلقة ونضيف نقطة لتغيّر الإرهاق. هذه المقارنة تشرح سلوك النموذج في حالات بديلة، ولا تثبت أثر تعديل مهارة طالب حقيقي.</div>
+</section>
+<section aria-labelledby="third">
+  <div class="head"><span><bdi>LearnPath</bdi> · قراءة النتائج والاستعداد للمناقشة</span><bdi>03 / 03</bdi></div>
+  <h2 id="third">ماذا أثبتت التجربة؟</h2>
+  <p class="intro">داخل المحاكي، أكمل الوكيلان المسار في نحو 99 من كل 100 حلقة عند استخدام أيٍّ من الخوارزميتين، مقابل نحو 65 عند اختيار الموضوع المتاح والنشاط عشوائيًا.</p>
+  <p>كرّرنا التدريب خمس مرات ببذور من 42 إلى 46، مع 20,000 حلقة لكل خوارزمية في كل مرة. اختبرنا كل سياسة في 600 حلقة جديدة لكل تكرار، بالتساوي بين <bdi>Starter</bdi> و<bdi>Builder</bdi> و<bdi>Finisher</bdi>. استخدمنا حالات البداية والأرقام العشوائية نفسها للاستجابة في المحاولات المتناظرة حتى تكون المقارنة عادلة.</p>
+  <table class="results">
+    <thead><tr><th scope="col">السياسة</th><th scope="col">العائد</th><th scope="col">الإكمال</th><th scope="col">المحاولات</th><th scope="col">صحة الإجابات</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><bdi>Q-learning</bdi></th><td>14.329</td><td><bdi>98.73%</bdi></td><td>6.820</td><td><bdi>88.41%</bdi></td></tr>
+      <tr><th scope="row"><bdi>SARSA</bdi></th><td>14.341</td><td><bdi>98.93%</bdi></td><td>6.817</td><td><bdi>88.53%</bdi></td></tr>
+      <tr><th scope="row">عشوائية</th><td>5.637</td><td><bdi>64.67%</bdi></td><td>8.753</td><td><bdi>59.49%</bdi></td></tr>
+    </tbody>
+  </table>
+  <p class="note">الجدول يلخّص 3,000 حلقة تقييم لكل سياسة. العائد متوسط مجموع المكافآت بلا خصم، والمحاولات تشمل الحلقات التي بلغت الحد الأقصى. نحسب نسبة الإجابات الصحيحة داخل كل حلقة ثم نأخذ المتوسط.</p>
+  <h3>هل فازت <bdi>SARSA</bdi>؟</h3>
+  <p>كان متوسطها أعلى قليلًا. عند طرح نتائج <bdi>SARSA</bdi> من <bdi>Q-learning</bdi> داخل كل تكرار، بلغ متوسط فرق العائد <bdi>−0.0128</bdi> بانحراف معياري <bdi>0.1409</bdi>، وفرق الإكمال <bdi>−0.20</bdi> نقطة مئوية بانحراف معياري <bdi>0.45</bdi> نقطة. تغيّر اتجاه الفرق بين التكرارات الخمسة، لذا لا نستنتج تفوقًا ثابتًا.</p>
+  <div class="callout"><strong>الفارق الأوضح مع الاختيار العشوائي.</strong> حققت <bdi>Q-learning</bdi> زيادة قدرها <bdi>34.07</bdi> نقطة مئوية في الإكمال، بمتوسط محاولات أقل بمقدار <bdi>1.933</bdi>. بلغ إكمال المبتدئين <bdi>96.4%</bdi> مقابل <bdi>9.7%</bdi> عشوائيًا، بينما بلغ <bdi>100%</bdi> لدى <bdi>Finisher</bdi> بالسياسات الثلاث.</div>
+  <h3>أسئلة متوقعة في المناقشة</h3>
+  <dl>
+    <dt>كيف نعيد تجربة واحدة من الجدول؟</dt>
+    <dd>تعرض التجارب متوسط خمسة تكرارات افتراضيًا. اختر تدريب النماذج ثم زوجًا واحدًا من البذور واترك التدريب عند 42 والاختبار عند 2026. تصبح نسبة إكمال <bdi>Q-learning</bdi> حينها <bdi>98.17%</bdi>.</dd>
+    <dt>هل قيمة <bdi>Q</bdi> هي احتمال الإجابة الصحيحة؟</dt>
+    <dd>هي تقدير للعائد المخصوم. يحدّد المحاكي احتمال الإجابة من المستوى ونوع النشاط والإرهاق والفجوات في المهارات السابقة. في التدريب اليدوي تحدّد إجابة المستخدم نتيجة المحاولة.</dd>
+    <dt>ما أهم حدود المشروع؟ وكيف يمكن تطويره؟</dt>
+    <dd>احتمالات المحاكي مفترضة، ولم نختبر الأثر على طلاب حقيقيين. لا يرى الوكيلان عدد المحاولات المتبقية. يمكن إضافته للحالة واختبار الأثر، ثم تقييم النموذج على بيانات تعليمية مناسبة بموافقة المشاركين.</dd>
+  </dl>
+  <p class="note">ملفات النتائج تشمل <bdi>trace.json</bdi> للقرارات و<bdi>summary.csv</bdi> للمتوسطات و<bdi>paired_differences.csv</bdi> للفروق.</p>
+</section>
+</main>
+</body>
+</html>
